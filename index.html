@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f6">
+
+    <title>Happy Birthday Drushyuuu ♡</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Floating decorations -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Welcome Section -->
+    <section id="welcome" class="welcome-section">
+
+        <div class="welcome-content">
+            <p class="small-heading">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+
+            <h1>Happy Birthday</h1>
+
+            <h2>Drushyuuu ♡</h2>
+
+            <p class="welcome-message">
+                Today is all about you.
+                I've made a little something special,
+                filled with surprises and memories.
+            </p>
+
+            <button class="main-button" id="startButton">
+                Open Your Surprise ✨
+            </button>
+
+            <p class="bottom-note">Made with love, just for you ♡</p>
+        </div>
+
+    </section>
+
+
+    <!-- Birthday Cake Section -->
+    <section id="cake-section" class="content-section hidden">
+
+        <div class="section-heading">
+            <p class="small-heading">LET'S CELEBRATE</p>
+            <h2>A Wish Just For You 🎂</h2>
+
+            <p>
+                Make a wish and blow out all 16 candles!
+            </p>
+        </div>
+
+        <div class="cake-container">
+
+            <div class="cake">
+
+                <div class="candles" id="candles">
+
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+
+                </div>
+
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+        </div>
+
+        <p id="candleMessage" class="candle-message">
+            Take a deep breath and make a wish! ♡
+        </p>
+
+        <div class="cake-buttons">
+
+            <button class="main-button" id="blowButton">
+                Blow Out Candles 🕯️
+            </button>
+
+            <button class="secondary-button" id="micButton">
+                🎤 Use Your Microphone
+            </button>
+
+        </div>
+
+        <p class="music-note">
+            ♫ A little birthday melody just for you
+        </p>
+
+        <button class="secondary-button" id="musicButton">
+            ♫ Play / Pause Music
+        </button>
+
+        <button class="main-button hidden" id="toGiftsButton">
+            Discover Your Gifts 🎁
+        </button>
+
+    </section>
+
+
+    <!-- Gifts Section -->
+    <section id="gifts-section" class="content-section hidden">
+
+        <div class="section-heading">
+
+            <p class="small-heading">18 LITTLE SURPRISES</p>
+
+            <h2>Made Just For You ♡</h2>
+
+            <p>
+                Each little box holds something special.
+                Open them one by one!
+            </p>
+
+        </div>
+
+        <div class="gift-grid" id="giftGrid">
+
+            <button class="gift-box" data-gift="0">
+                <span>🎁</span>
+                <small>Gift 01</small>
+            </button>
+
+            <button class="gift-box" data-gift="1">
+                <span>🎀</span>
+                <small>Gift 02</small>
+            </button>
+
+            <button class="gift-box" data-gift="2">
+                <span>🎁</span>
+                <small>Gift 03</small>
+            </button>
+
+            <button class="gift-box" data-gift="3">
+                <span>💝</span>
+                <small>Gift 04</small>
+            </button>
+
+            <button class="gift-box" data-gift="4">
+                <span>🎁</span>
+                <small>Gift 05</small>
+            </button>
+
+            <button class="gift-box" data-gift="5">
+                <span>🎀</span>
+                <small>Gift 06</small>
+            </button>
+
+            <button class="gift-box" data-gift="6">
+                <span>🎁</span>
+                <small>Gift 07</small>
+            </button>
+
+            <button class="gift-box" data-gift="7">
+                <span>💗</span>
+                <small>Gift 08</small>
+            </button>
+
+            <button class="gift-box" data-gift="8">
+                <span>🎁</span>
+                <small>Gift 09</small>
+            </button>
+
+            <button class="gift-box" data-gift="9">
+                <span>🎀</span>
+                <small>Gift 10</small>
+            </button>
+
+            <button class="gift-box" data-gift="10">
+                <span>🎁</span>
+                <small>Gift 11</small>
+            </button>
+
+            <button class="gift-box" data-gift="11">
+                <span>💝</span>
+                <small>Gift 12</small>
+            </button>
+
+            <button class="gift-box" data-gift="12">
+                <span>🎁</span>
+                <small>Gift 13</small>
+            </button>
+
+            <button class="gift-box" data-gift="13">
+                <span>🎀</span>
+                <small>Gift 14</small>
+            </button>
+
+            <button class="gift-box" data-gift="14">
+                <span>🎁</span>
+                <small>Gift 15</small>
+            </button>
+
+            <button class="gift-box" data-gift="15">
+                <span>💗</span>
+                <small>Gift 16</small>
+            </button>
+
+            <button class="gift-box" data-gift="16">
+                <span>🎁</span>
+                <small>Gift 17</small>
+            </button>
+
+            <button class="gift-box" data-gift="17">
+                <span>💝</span>
+                <small>Gift 18</small>
+            </button>
+
+        </div>
+
+        <p class="gift-progress" id="giftProgress">
+            0 of 18 gifts opened ♡
+        </p>
+
+        <button class="main-button" id="toPhotosButton">
+            A Few More Surprises 📸
+        </button>
+
+    </section>
+
+
+    <!-- Gift Popup -->
+    <div class="gift-modal hidden" id="giftModal">
+
+        <div class="gift-modal-content">
+
+            <button class="close-button" id="closeGift">✕</button>
+
+            <span id="modalGiftIcon">🎁</span>
+
+            <p class="small-heading" id="modalGiftNumber">
+                A LITTLE SURPRISE
+            </p>
+
+            <h2 id="modalGiftTitle">A Special Gift</h2>
+
+            <p id="modalGiftMessage">
+                Your surprise will appear here.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Photograph Gallery -->
+    <section id="photos-section" class="content-section hidden">
+
+        <div class="section-heading">
+
+            <p class="small-heading">LITTLE PIECES OF MEMORIES</p>
+
+            <h2>Our Little Gallery 📸</h2>
+
+            <p>
+                A few moments worth keeping forever.
+            </p>
+
+        </div>
+
+        <div class="photo-grid">
+
+            <div class="photo-card">
+                <img src="photos/photo1.jpg" alt="Our memory 1">
+                <p>Our little memory ♡</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="photos/photo2.jpg" alt="Our memory 2">
+                <p>A moment to remember</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="photos/photo3.jpg" alt="Our memory 3">
+                <p>One of my favourites</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="photos/photo4.jpg" alt="Our memory 4">
+                <p>A beautiful moment</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="photos/photo5.jpg" alt="Our memory 5">
+                <p>Something special</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="photos/photo6.jpg" alt="Our memory 6">
+                <p>Another little memory</p>
+            </div>
+
+        </div>
+
+        <button class="main-button" id="toLetterButton">
+            One Last Gift 💌
+        </button>
+
+    </section>
+
+
+    <!-- Final Letter -->
+    <section id="letter-section" class="content-section hidden">
+
+        <div class="section-heading">
+
+            <p class="small-heading">SOMETHING FROM MY HEART</p>
+
+            <h2>One Last Surprise 💌</h2>
+
+            <p>
+                I've saved something special for the end.
+            </p>
+
+        </div>
+
+        <div class="envelope-container">
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-body">
+                    <span>♡</span>
+                </div>
+
+            </div>
+
+            <p>Tap the envelope to open your letter.</p>
+
+        </div>
+
+        <div class="letter hidden" id="finalLetter">
+
+            <h2>Dear Drushyuuu,</h2>
+
+            <p>
+                Happy 16th Birthday! ♡
+            </p>
+
+            <p>
+                [Write your heartfelt birthday letter here.]
+            </p>
+
+            <p>
+                [Add your favourite memories, wishes and things
+                you want her to know.]
+            </p>
+
+            <p class="letter-ending">
+                With love,<br>
+                Yours ♡
+            </p>
+
+        </div>
+
+        <p class="ending-message">
+            That's the end of your little surprise.
+            I hope it made your day special. ♡
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        Made especially for Drushyuuu ♡
+    </footer>
+
+</body>
+</html>
+
